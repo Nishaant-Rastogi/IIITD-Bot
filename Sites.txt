@@ -1,0 +1,7 @@
+https://www.iiitd.ac.in/admission/btech/2023
+https://www.iiitd.ac.in/about
+https://www.iiitd.ac.in/academics/resources
+UG Faq - not always updated
+https://www.iiitd.ac.in/academics/resources/acad-dishonesty (scraping needed)
+https://www.iiitd.ac.in/academics/resources/evaluation (Eval policy scraping needed)
+https://www.iiitd.ac.in/academics/btech/btp (Needs to be scraped)
